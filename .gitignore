@@ -1,0 +1,16 @@
+.env
+
+venv/
+__pycache__/
+
+data/pdb_files/
+data/*.h5
+data/*.pkl
+
+checkpoints/
+*.pt
+
+*.docx
+
+.vscode/
+.idea/
