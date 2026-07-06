@@ -1,0 +1,10 @@
+CC(C)Cc1ccc(cc1)C(C)C(=O)O Ibuprofen
+CC(=O)Oc1ccccc1C(=O)O Aspirin
+Cn1cnc2c1c(=O)n(c(=O)n2C)C Caffeine
+CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(cc1)C(=O)NC(CCC(=O)O)C(=O)O Methotrexate
+CCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1 Tamoxifen
+C#Cc1cccc(Nc2ncnc3cc(OCCO)c(OCCO)cc23)c1 Erlotinib
+COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1 Gefitinib
+CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1 Sorafenib
+CC1(CCC(=C1)CN2CCN(CC2)c3ccc(cc3)C(=O)NS(=O)(=O)c4ccc(cc4)NC(=O)c5cnc6ccccc6n5)C Venetoclax
+Cc1cn(-c2cc(NC(=O)c3ccc(CN4CCN(CC4)C)cc3)nc(c2)c2ccc(F)cc2)cn1 Nilotinib

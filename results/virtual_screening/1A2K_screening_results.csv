@@ -1,0 +1,11 @@
+molecule,smiles,confidence,pose_sdf,status,pdb_id,pocket_center_x,pocket_center_y,pocket_center_z,rank
+Ibuprofen,CC(C)Cc1ccc(cc1)C(C)C(=O)O,0.8216,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,1
+Aspirin,CC(=O)Oc1ccccc1C(=O)O,0.5501,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,2
+Caffeine,Cn1cnc2c1c(=O)n(c(=O)n2C)C,0.5385,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,3
+Erlotinib,C#Cc1cccc(Nc2ncnc3cc(OCCO)c(OCCO)cc23)c1,0.5261,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,4
+Gefitinib,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,0.5179,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,5
+Nilotinib,Cc1cn(-c2cc(NC(=O)c3ccc(CN4CCN(CC4)C)cc3)nc(c2)c2ccc(F)cc2)cn1,0.44,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,6
+Sorafenib,CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1,0.4339,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,7
+Tamoxifen,CCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,0.4008,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,8
+Methotrexate,CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(cc1)C(=O)NC(CCC(=O)O)C(=O)O,0.2947,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,9
+Venetoclax,CC1(CCC(=C1)CN2CCN(CC2)c3ccc(cc3)C(=O)NS(=O)(=O)c4ccc(cc4)NC(=O)c5cnc6ccccc6n5)C,0.1416,,mock_score (DiffDock API unavailable),1A2K,26.701719963550566,-1.9904200315475464,89.71524017333985,10
